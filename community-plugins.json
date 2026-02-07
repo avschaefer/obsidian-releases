@@ -7,6 +7,13 @@
     "repo": "argenos/nldates-obsidian"
   },
   {
+    "id": "equation-studio",
+    "name": "Equation Studio",
+    "author": "avschaefer",
+    "description": "A visual LaTeX formula editor with quick templates and virtual keyboard support",
+    "repo": "avschaefer/obsidian-equation-studio"
+  },
+  {
     "id": "hotkeysplus-obsidian",
     "name": "Hotkeys++",
     "author": "Argentina Ortega Sainz",
